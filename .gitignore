@@ -1,0 +1,27 @@
+
+# IntelliJ / IDE
+.idea/
+.vscode/
+*.iml
+
+# React
+**/node_modules/
+Library_frontend/dist/
+Library_frontend/build/
+
+# Spring Boot / Maven
+**/target/
+*.class
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local database configuration
+application-local.properties
+application-local.yml
+
+# OS
+.DS_Store
+Thumbs.db
